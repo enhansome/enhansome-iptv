@@ -1,7 +1,7 @@
 {
   "items": [],
   "metadata": {
-    "last_updated": "2026-11-30T03:31:07.342Z",
+    "last_updated": "2026-12-01T10:57:54.229Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources related to IPTV",
@@ -9,11 +9,11 @@
       "id": 208640453,
       "language": null,
       "license": null,
-      "last_commit": "2026-11-24T23:04:48Z",
+      "last_commit": "2026-11-30T05:22:26Z",
       "open_issues": 0,
       "owner": "iptv-org",
       "repo": "awesome-iptv",
-      "stars": 12971,
+      "stars": 12976,
       "topics": [
         "epg",
         "iptv",
@@ -21,7 +21,7 @@
         "tv"
       ]
     },
-    "original_repository_sha": "216bf8b511b3365e089fa383954970ceaab51b19",
+    "original_repository_sha": "abab0c949a09db887d2c6d2e21c33606737bd0f9",
     "enhanced_repository": "enhansome/enhansome-iptv",
     "enhanced_repository_description": null,
     "title": "Awesome IPTV with stars"

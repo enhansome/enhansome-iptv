@@ -6,6 +6,9 @@ A curated list of resources related to IPTV.
 
 * 🔌 [Devices](https://github.com/iptv-org/awesome-iptv/discussions/categories/devices)
 * 📡 [Providers](https://github.com/iptv-org/awesome-iptv/discussions/categories/providers)
+  * [TV](https://github.com/iptv-org/awesome-iptv/discussions/categories/providers?discussions_q=is%3Aopen+category%3AProviders+label%3ATV)
+  * [EPG](https://github.com/iptv-org/awesome-iptv/discussions/categories/providers?discussions_q=is%3Aopen+category%3AProviders+label%3AEPG)
+  * [VOD](https://github.com/iptv-org/awesome-iptv/discussions/categories/providers?discussions_q=is%3Aopen+category%3AProviders+label%3AVOD)
 * 📺 [Players](https://github.com/iptv-org/awesome-iptv/discussions/categories/players)
   * [Web](https://github.com/iptv-org/awesome-iptv/discussions/categories/players?discussions_q=is%3Aopen+category%3APlayers+label%3AWeb)
   * [Windows](https://github.com/iptv-org/awesome-iptv/discussions/categories/players?discussions_q=is%3Aopen+category%3APlayers+label%3AWindows)
@@ -87,4 +90,4 @@ Once reviewed, the link will be published in the appropriate category in the [Di
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
